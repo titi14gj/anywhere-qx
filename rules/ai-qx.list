@@ -1,108 +1,110 @@
 # AI - Quantumult X Routing Rule Set
 # Converted from rules/ai.arrs
-# Policy is assigned by the main Quantumult X config via force-policy=AI
+# Each rule carries the AI policy for valid QX syntax; main config can still use force-policy=AI.
 
 # OpenAI ChatGPT
-host-suffix, chatgpt.livekit.cloud
-host-suffix, host.livekit.cloud
-host-suffix, turn.livekit.cloud
-host-suffix, openai.com.cdn.cloudflare.net
-host-suffix, openaiapi-site.azureedge.net
-host-suffix, openaicomproductionae4b.blob.core.windows.net
-host-suffix, production-openaicom-storage.azureedge.net
-host-suffix, chat.com
-host-suffix, chatgpt.com
-host-suffix, oaistatic.com
-host-suffix, oaiusercontent.com
-host-suffix, openai.com
-host-suffix, sora.com
+host-wildcard, *chatgpt-async-webps-prod-*.webpubsub.azure.com, AI
+host-wildcard, *openaicom-api-*.azurefd.net, AI
+host-suffix, chatgpt.livekit.cloud, AI
+host-suffix, host.livekit.cloud, AI
+host-suffix, turn.livekit.cloud, AI
+host-suffix, openai.com.cdn.cloudflare.net, AI
+host-suffix, openaiapi-site.azureedge.net, AI
+host-suffix, openaicomproductionae4b.blob.core.windows.net, AI
+host-suffix, production-openaicom-storage.azureedge.net, AI
+host-suffix, chat.com, AI
+host-suffix, chatgpt.com, AI
+host-suffix, oaistatic.com, AI
+host-suffix, oaiusercontent.com, AI
+host-suffix, openai.com, AI
+host-suffix, sora.com, AI
 
 # Apple Intelligence
-host-suffix, apple-relay.apple.com
-host-suffix, apple-relay.fastly-edge.com
-host-suffix, apple-relay.cloudflare.com
-host-suffix, apple-relay.akamaized.net
-host-suffix, gateway.icloud.com
-host-suffix, guzzoni.apple.com
-host-suffix, cp4.cloudflare.com
-host-suffix, gspe1-ssl.ls.apple.com
-host-suffix, apps.mzstatic.com
+host-suffix, apple-relay.apple.com, AI
+host-suffix, apple-relay.fastly-edge.com, AI
+host-suffix, apple-relay.cloudflare.com, AI
+host-suffix, apple-relay.akamaized.net, AI
+host-suffix, gateway.icloud.com, AI
+host-suffix, guzzoni.apple.com, AI
+host-suffix, cp4.cloudflare.com, AI
+host-suffix, gspe1-ssl.ls.apple.com, AI
+host-suffix, apps.mzstatic.com, AI
 
 # GitHub Copilot
-host-suffix, api.githubcopilot.com
-host-suffix, copilot-proxy.githubusercontent.com
-host-suffix, copilot.microsoft.com
-host-suffix, sydney.bing.com
-host-suffix, githubcopilot.com
+host-suffix, api.githubcopilot.com, AI
+host-suffix, copilot-proxy.githubusercontent.com, AI
+host-suffix, copilot.microsoft.com, AI
+host-suffix, sydney.bing.com, AI
+host-suffix, githubcopilot.com, AI
 
 # Google Gemini
-host-suffix, ai.google.dev
-host-suffix, aida.googleapis.com
-host-suffix, aistudio.google.com
-host-suffix, alkalicore-pa.clients6.google.com
-host-suffix, alkalimakersuite-pa.clients6.google.com
-host-suffix, bard.google.com
-host-suffix, deepmind.com
-host-suffix, deepmind.google
-host-suffix, geller-pa.googleapis.com
-host-suffix, gemini.google.com
-host-suffix, generativeai.google
-host-suffix, generativelanguage.googleapis.com
-host-suffix, makersuite.google.com
-host-suffix, proactivebackend-pa.googleapis.com
+host-suffix, ai.google.dev, AI
+host-suffix, aida.googleapis.com, AI
+host-suffix, aistudio.google.com, AI
+host-suffix, alkalicore-pa.clients6.google.com, AI
+host-suffix, alkalimakersuite-pa.clients6.google.com, AI
+host-suffix, bard.google.com, AI
+host-suffix, deepmind.com, AI
+host-suffix, deepmind.google, AI
+host-suffix, geller-pa.googleapis.com, AI
+host-suffix, gemini.google.com, AI
+host-suffix, generativeai.google, AI
+host-suffix, generativelanguage.googleapis.com, AI
+host-suffix, makersuite.google.com, AI
+host-suffix, proactivebackend-pa.googleapis.com, AI
 
 # Anthropic Claude
-host-suffix, anthropic.com
-host-suffix, claude.ai
-host-suffix, claude.com
-host-suffix, clau.de
-host-suffix, claudeusercontent.com
-ip-cidr, 160.79.104.0/23, no-resolve
-ip6-cidr, 2607:6bc0::/48, no-resolve
+host-suffix, anthropic.com, AI
+host-suffix, claude.ai, AI
+host-suffix, claude.com, AI
+host-suffix, clau.de, AI
+host-suffix, claudeusercontent.com, AI
+ip-cidr, 160.79.104.0/23, AI, no-resolve
+ip6-cidr, 2607:6bc0::/48, AI, no-resolve
 
 # JetBrains AI
-host-suffix, grazie.ai
-host-suffix, grazie.aws.intellij.net
-host-suffix, jetbrains.ai
+host-suffix, grazie.ai, AI
+host-suffix, grazie.aws.intellij.net, AI
+host-suffix, jetbrains.ai, AI
 
-# Meta AI & Muse (Personal Agent & Muse Code)
-host-suffix, muse.ai
-host-suffix, museai.com
-host-suffix, ai.meta.com
-host-suffix, llama.meta.com
-host-suffix, llama.com
-host-suffix, atmeta.com
-host-suffix, auth.meta.com
-host-suffix, account.meta.com
-host-suffix, accountscenter.meta.com
-host-suffix, accounts.meta.com
-host-suffix, meta.graph.meta.com
-host-suffix, developer.meta.com
-host-suffix, imagine.meta.com
-host-suffix, meta.ai
-host-keyword, metaai
-host-suffix, metaaivm.com
-host-suffix, metaaiusercontent.com
-host-suffix, ecto1usercontent.com
-host-suffix, meta-agents-apps.workers.dev
-host-suffix, meta-ohttp-config-prod.fastly-edge.com
-host-suffix, meta-ohttp-relay-prod.fastly-edge.com
+# Meta AI & Muse
+host-suffix, muse.ai, AI
+host-suffix, museai.com, AI
+host-suffix, ai.meta.com, AI
+host-suffix, llama.meta.com, AI
+host-suffix, llama.com, AI
+host-suffix, atmeta.com, AI
+host-suffix, auth.meta.com, AI
+host-suffix, account.meta.com, AI
+host-suffix, accountscenter.meta.com, AI
+host-suffix, accounts.meta.com, AI
+host-suffix, meta.graph.meta.com, AI
+host-suffix, developer.meta.com, AI
+host-suffix, imagine.meta.com, AI
+host-suffix, meta.ai, AI
+host-keyword, metaai, AI
+host-suffix, metaaivm.com, AI
+host-suffix, metaaiusercontent.com, AI
+host-suffix, ecto1usercontent.com, AI
+host-suffix, meta-agents-apps.workers.dev, AI
+host-suffix, meta-ohttp-config-prod.fastly-edge.com, AI
+host-suffix, meta-ohttp-relay-prod.fastly-edge.com, AI
 
 # Perplexity AI
-host-suffix, pplx.ai
-host-suffix, perplexity.ai
-host-suffix, perplexity.com
+host-suffix, pplx.ai, AI
+host-suffix, perplexity.ai, AI
+host-suffix, perplexity.com, AI
 
 # Mistral AI
-host-suffix, chat.mistral.ai
-host-suffix, console.mistral.ai
-host-suffix, mistral.ai
+host-suffix, chat.mistral.ai, AI
+host-suffix, console.mistral.ai, AI
+host-suffix, mistral.ai, AI
 
 # Grok AI
-host-suffix, api.x.ai
-host-suffix, x.ai
-host-suffix, grok.com
+host-suffix, api.x.ai, AI
+host-suffix, x.ai, AI
+host-suffix, grok.com, AI
 
 # Trae AI
-host-suffix, trae-api-sg.mchost.guru
-host-suffix, trae.ai
+host-suffix, trae-api-sg.mchost.guru, AI
+host-suffix, trae.ai, AI
