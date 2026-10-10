@@ -1,0 +1,108 @@
+# AI - Quantumult X Routing Rule Set
+# Converted from rules/ai.arrs
+# Policy is assigned by the main Quantumult X config via force-policy=AI
+
+# OpenAI ChatGPT
+host-suffix, chatgpt.livekit.cloud
+host-suffix, host.livekit.cloud
+host-suffix, turn.livekit.cloud
+host-suffix, openai.com.cdn.cloudflare.net
+host-suffix, openaiapi-site.azureedge.net
+host-suffix, openaicomproductionae4b.blob.core.windows.net
+host-suffix, production-openaicom-storage.azureedge.net
+host-suffix, chat.com
+host-suffix, chatgpt.com
+host-suffix, oaistatic.com
+host-suffix, oaiusercontent.com
+host-suffix, openai.com
+host-suffix, sora.com
+
+# Apple Intelligence
+host-suffix, apple-relay.apple.com
+host-suffix, apple-relay.fastly-edge.com
+host-suffix, apple-relay.cloudflare.com
+host-suffix, apple-relay.akamaized.net
+host-suffix, gateway.icloud.com
+host-suffix, guzzoni.apple.com
+host-suffix, cp4.cloudflare.com
+host-suffix, gspe1-ssl.ls.apple.com
+host-suffix, apps.mzstatic.com
+
+# GitHub Copilot
+host-suffix, api.githubcopilot.com
+host-suffix, copilot-proxy.githubusercontent.com
+host-suffix, copilot.microsoft.com
+host-suffix, sydney.bing.com
+host-suffix, githubcopilot.com
+
+# Google Gemini
+host-suffix, ai.google.dev
+host-suffix, aida.googleapis.com
+host-suffix, aistudio.google.com
+host-suffix, alkalicore-pa.clients6.google.com
+host-suffix, alkalimakersuite-pa.clients6.google.com
+host-suffix, bard.google.com
+host-suffix, deepmind.com
+host-suffix, deepmind.google
+host-suffix, geller-pa.googleapis.com
+host-suffix, gemini.google.com
+host-suffix, generativeai.google
+host-suffix, generativelanguage.googleapis.com
+host-suffix, makersuite.google.com
+host-suffix, proactivebackend-pa.googleapis.com
+
+# Anthropic Claude
+host-suffix, anthropic.com
+host-suffix, claude.ai
+host-suffix, claude.com
+host-suffix, clau.de
+host-suffix, claudeusercontent.com
+ip-cidr, 160.79.104.0/23, no-resolve
+ip6-cidr, 2607:6bc0::/48, no-resolve
+
+# JetBrains AI
+host-suffix, grazie.ai
+host-suffix, grazie.aws.intellij.net
+host-suffix, jetbrains.ai
+
+# Meta AI & Muse (Personal Agent & Muse Code)
+host-suffix, muse.ai
+host-suffix, museai.com
+host-suffix, ai.meta.com
+host-suffix, llama.meta.com
+host-suffix, llama.com
+host-suffix, atmeta.com
+host-suffix, auth.meta.com
+host-suffix, account.meta.com
+host-suffix, accountscenter.meta.com
+host-suffix, accounts.meta.com
+host-suffix, meta.graph.meta.com
+host-suffix, developer.meta.com
+host-suffix, imagine.meta.com
+host-suffix, meta.ai
+host-keyword, metaai
+host-suffix, metaaivm.com
+host-suffix, metaaiusercontent.com
+host-suffix, ecto1usercontent.com
+host-suffix, meta-agents-apps.workers.dev
+host-suffix, meta-ohttp-config-prod.fastly-edge.com
+host-suffix, meta-ohttp-relay-prod.fastly-edge.com
+
+# Perplexity AI
+host-suffix, pplx.ai
+host-suffix, perplexity.ai
+host-suffix, perplexity.com
+
+# Mistral AI
+host-suffix, chat.mistral.ai
+host-suffix, console.mistral.ai
+host-suffix, mistral.ai
+
+# Grok AI
+host-suffix, api.x.ai
+host-suffix, x.ai
+host-suffix, grok.com
+
+# Trae AI
+host-suffix, trae-api-sg.mchost.guru
+host-suffix, trae.ai
