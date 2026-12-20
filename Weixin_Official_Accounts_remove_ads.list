@@ -1,0 +1,4 @@
+# 微信公众号去广告 - Quantumult X
+# Original author: RuCu6 (https://github.com/RuCu6)
+# Upstream version: 2026-10-02 13:57:49
+host-suffix, wxs.qq.com, reject
