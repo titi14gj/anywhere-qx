@@ -1,0 +1,4 @@
+# Reloc Anti-Snapback (Safe Subset)
+# Quantumult X native filter rules
+host, gs-loc.apple.com, reject
+host, gs-loc-cn.apple.com, reject
